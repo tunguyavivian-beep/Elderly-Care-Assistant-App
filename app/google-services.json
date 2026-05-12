@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "146021099082",
+    "firebase_url": "https://elderly-care-assistant-a-f2273-default-rtdb.firebaseio.com",
+    "project_id": "elderly-care-assistant-a-f2273",
+    "storage_bucket": "elderly-care-assistant-a-f2273.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:146021099082:android:54a33b775333ce3e2ca8b3",
+        "android_client_info": {
+          "package_name": "com.example.elderlycareassistantapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZ35Vm06Umsf7VFR_v9G2RuNCvPanM7eQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
